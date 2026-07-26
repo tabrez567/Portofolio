@@ -2,7 +2,7 @@
 
 A modern, highly interactive, and responsive cybersecurity portfolio website designed for **Tabrez Ansari**, a B.Sc IT graduate specializing in **Web Application Penetration Testing (VAPT)**, **Ethical Hacking**, and **Network Security**.
 
-Live Link: **[tabrez567.github.io/Portofolio/](https://tabrez567.github.io/Portofolio/)** *(or your custom deployment URL)*
+Live Link: **[tabrez567.github.io/Portofolio/](https://tabrez567.github.io/Portofolio/)** 
 
 ---
 
